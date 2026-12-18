@@ -4,7 +4,7 @@ import { formatAuteur } from "@/lib/format";
 import VoteButton from "./VoteButton";
 
 /** Une excuse avec sa catégorie, son auteur et son bouton de vote. `rank` est optionnel (Top 10). */
-export default function ExcuseCard({ excuse, rank }: { excuse: Excuse; rank?: number }) {
+export default function ExcuseCard({ excuse, rank }: Readonly<{ excuse: Excuse; rank?: number }>) {
   return (
     <article className="excuse">
       {rank !== undefined && <span className="rank">#{rank}</span>}

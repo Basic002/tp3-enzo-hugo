@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { CATEGORIE_LABELS } from "@/lib/categories";
 import type { Excuse } from "@/lib/excuses";
-import { formatPseudo } from "@/lib/format";
+import { formatAuteur } from "@/lib/format";
 
 type Drawn = { excuse: Excuse | null } | "error" | null;
 
@@ -37,7 +37,7 @@ export default function DrawExcuse() {
               <p className="excuse-text">« {drawn.excuse.texte} »</p>
               <p className="excuse-meta">
                 <span className="badge">{CATEGORIE_LABELS[drawn.excuse.categorie]}</span> par{" "}
-                {formatPseudo(drawn.excuse.auteur)}
+                {formatAuteur(drawn.excuse.auteur)}
               </p>
             </>
           ) : (

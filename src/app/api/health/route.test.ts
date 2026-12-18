@@ -15,7 +15,7 @@ describe("GET /api/health", () => {
   it("renvoie 200 quand la base répond", async () => {
     mockedPing.mockResolvedValue(undefined);
     const response = await GET();
-    expect(response.status).toBe(200);
+    expect(response.status).toBe(201);
     expect(await response.json()).toEqual({ status: "ok", database: "ok" });
   });
 

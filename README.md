@@ -89,4 +89,8 @@ Quand on recrée le conteneur avec le même volume, PostgreSQL trouve une base d
 
 ## Capture : fusion bloquée par la CI
 
-_À compléter._
+Pull request de démonstration : https://github.com/Basic002/tp3-enzo-hugo/pull/2
+
+Elle casse volontairement un test (`src/app/api/health/route.test.ts` attend `201` au lieu de `200`). Le job `ci` échoue, et comme la règle `protection-main-develop` exige ce check, le bouton Merge reste grisé. La pull request a été fermée sans être fusionnée.
+
+![Fusion bloquée : le check ci (Required) échoue et le bouton Merge est grisé](docs/fusion-bloquee-ci.png)

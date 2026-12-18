@@ -1,0 +1,26 @@
+# dépendances
+/node_modules
+
+# build Next.js
+/.next/
+/out/
+next-env.d.ts
+
+# tests
+/coverage/
+
+# secrets : ne jamais commiter
+.env
+.env.local
+.env.*.local
+
+# Vercel
+.vercel
+
+# divers
+.DS_Store
+*.tsbuildinfo
+npm-debug.log*
+
+# fichier régénéré par Next.js à chaque lancement
+AGENTS.md

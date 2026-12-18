@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   description: "Déposez vos meilleures excuses, votez, et dégainez-en une quand la prod tombe.",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="fr">
       <body>

@@ -50,9 +50,7 @@ export async function voteForExcuse(id: number): Promise<number | null> {
 /** F5 : une excuse tirée au hasard par la base, ou `null` si la table est vide. */
 export async function getRandomExcuse(): Promise<Excuse | null> {
   const rows = await query<Excuse>(`SELECT ${COLUMNS} FROM excuse ORDER BY random() LIMIT 1`);
-  let excuse: Excuse | null = null;
-  excuse = rows[0] ?? null;
-  return excuse;
+  return rows[0] ?? null;
 }
 
 /** F7 : vérifie que la base répond. */

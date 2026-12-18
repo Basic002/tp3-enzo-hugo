@@ -11,9 +11,9 @@ export const dynamic = "force-dynamic";
 /** Page d'accueil : liste des excuses (F1), filtre par catégorie (F6), ajout (F2), tirage (F5). */
 export default async function HomePage({
   searchParams,
-}: {
+}: Readonly<{
   searchParams: Promise<{ categorie?: string | string[] }>;
-}) {
+}>) {
   const { categorie: rawCategorie } = await searchParams;
   // Une catégorie inconnue (ou répétée) dans l'URL est ignorée : on affiche tout.
   const categorie = isCategorie(rawCategorie) ? rawCategorie : undefined;
